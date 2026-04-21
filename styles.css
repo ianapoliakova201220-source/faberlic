@@ -85,7 +85,7 @@ body::after {
   border-radius: 999px;
   backdrop-filter: blur(18px);
   box-shadow: var(--shadow);
-  overflow: hidden;
+  overflow: visible;
 }
 
 .site-header::before {
